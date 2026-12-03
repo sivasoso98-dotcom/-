@@ -1,7 +1,6 @@
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-# Read processes from input.txt (same folder as this Python file)
 processes = []
 input_file = Path(__file__).with_name("input.txt")
 
@@ -23,8 +22,7 @@ with open(input_file, "r", encoding="utf-8") as file:
 
         if at < 0 or bt <= 0:
             raise ValueError(f"Invalid arrival/burst time: {line}")
-
-        # The last value keeps the original order for tie-breaking
+            
         processes.append((name, at, bt, len(processes)))
 
 if not processes:
