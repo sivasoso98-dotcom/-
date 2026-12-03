@@ -18,7 +18,7 @@ with open(input_file, "r", encoding="utf-8") as file:
         name, at, bt, priority = parts
         at = int(at)
         bt = int(bt)
-        priority = int(priority)  # Read from file; not used by FCFS or SJF
+        priority = int(priority) 
 
         if at < 0 or bt <= 0:
             raise ValueError(f"Invalid arrival/burst time: {line}")
